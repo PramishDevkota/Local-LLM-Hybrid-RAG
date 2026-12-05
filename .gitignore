@@ -1,0 +1,56 @@
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Uploaded Documents
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Generated Vector Database
+vector_store/
+faiss_index/
+*.faiss
+*.index
+
+# Model Cache
+.cache/
+huggingface_cache/
+models/
+
+# Logs
+*.log
+logs/
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
