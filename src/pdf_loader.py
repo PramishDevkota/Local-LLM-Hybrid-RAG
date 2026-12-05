@@ -1,12 +1,12 @@
 
-import fitz
+import pymupdf
 
 
 def extract_pdf(pdf_path):
 
     documents = []
 
-    pdf = fitz.open(pdf_path)
+    pdf = pymupdf.open(pdf_path)
 
     for page_number, page in enumerate(pdf):
 
